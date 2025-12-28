@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopSeva App</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/Images/SHOPSEVA_2025.png">
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+</head>
+<body>
+
+<div class="container">
+  <div class="app-card">
+
+    <img src="/Images/SHOPSEVA_2025.png" class="app-icon" />
+    <h1>ShopSeva App</h1>
+    <p class="developer">by shopseva.online</p>
+
+    <button id="downloadBtn">
+      <i class="fas fa-download"></i> Download
+    </button>
+
+<div class="progress-box hidden" id="progressBox">
+  <div class="progress-circle">
+    <span id="progressText">0%</span>
+  </div>
+
+  <p id="statusText">Downloading…</p>
+  <p id="speedText">0 KB/s</p>
+  <p id="etaText">Calculating time…</p>
+</div>
+
+
+    <!-- =========================
+         SCREENSHOTS SLIDER
+    ========================== -->
+    <div class="screenshots-section">
+      <h2>App Screenshots</h2>
+
+      <div class="screenshots-slider" id="slider">
+
+        <!-- Image -->
+        <div class="slide skeleton" data-type="image" data-src="screenshots/screen1.jpg">
+          <img src="/ShopSeva_Screen_Shot/Screenshot_2025-12-24-12-53-11-69_7dacc03909fcac1f09a1726d1be664b0.jpg" />
+        </div>
+
+        <!-- Video -->
+        <!-- <div class="slide skeleton" data-type="video" data-src="screenshots/preview.mp4">
+          <video muted playsinline preload="metadata"></video>
+        </div> -->
+
+        <div class="slide skeleton" data-type="image" data-src="screenshots/screen2.jpg">
+          <img src="/ShopSeva_Screen_Shot/Screenshot_2025-12-24-12-53-25-65_7dacc03909fcac1f09a1726d1be664b0.jpg" />
+        </div>
+
+        <div class="slide skeleton" data-type="image" data-src="screenshots/screen3.jpg">
+          <img src="ShopSeva_Screen_Shot/Screenshot_2025-12-24-12-54-04-03_7dacc03909fcac1f09a1726d1be664b0.jpg" />
+        </div>
+        <div class="slide skeleton" data-type="image" data-src="screenshots/screen3.jpg">
+          <img src="/ShopSeva_Screen_Shot/Screenshot_2025-12-24-12-54-44-25_7dacc03909fcac1f09a1726d1be664b0.jpg" />
+        </div>
+        <div class="slide skeleton" data-type="image" data-src="screenshots/screen3.jpg">
+          <img src="/ShopSeva_Screen_Shot/Screenshot_2025-12-24-12-54-55-81_7dacc03909fcac1f09a1726d1be664b0.jpg" />
+        </div>
+        <div class="slide skeleton" data-type="image" data-src="screenshots/screen3.jpg">
+          <img src="ShopSeva_Screen_Shot/Screenshot_2025-12-24-12-54-59-88_7dacc03909fcac1f09a1726d1be664b0.jpg" />
+        </div>
+        <div class="slide skeleton" data-type="image" data-src="screenshots/screen3.jpg">
+          <img src="ShopSeva_Screen_Shot/Screenshot_2025-12-24-12-55-10-46_7dacc03909fcac1f09a1726d1be664b0.jpg" />
+        </div>
+        <div class="slide skeleton" data-type="image" data-src="screenshots/screen3.jpg">
+          <img src="ShopSeva_Screen_Shot/Screenshot_2025-12-24-12-55-48-15_7dacc03909fcac1f09a1726d1be664b0.jpg" />
+        </div>
+        <div class="slide skeleton" data-type="image" data-src="screenshots/screen3.jpg">
+          <img src="/ShopSeva_Screen_Shot/Screenshot_2025-12-24-12-56-20-95_7dacc03909fcac1f09a1726d1be664b0.jpg" />
+        </div>
+        <div class="slide skeleton" data-type="image" data-src="screenshots/screen3.jpg">
+          <img src="/ShopSeva_Screen_Shot/Screenshot_2025-12-24-12-56-53-28_7dacc03909fcac1f09a1726d1be664b0.jpg" />
+        </div>
+        <div class="slide skeleton" data-type="image" data-src="screenshots/screen3.jpg">
+          <img src="/ShopSeva_Screen_Shot/Screenshot_2025-12-24-12-57-49-06_7dacc03909fcac1f09a1726d1be664b0.jpg" />
+        </div>
+        <div class="slide skeleton" data-type="image" data-src="screenshots/screen3.jpg">
+          <img src="/ShopSeva_Screen_Shot/Screenshot_2025-12-24-12-59-07-10_7dacc03909fcac1f09a1726d1be664b0.jpg" />
+        </div>
+        <div class="slide skeleton" data-type="image" data-src="screenshots/screen3.jpg">
+          <img src="/ShopSeva_Screen_Shot/Screenshot_2025-12-24-12-59-26-58_7dacc03909fcac1f09a1726d1be664b0.jpg" />
+        </div>
+        <div class="slide skeleton" data-type="image" data-src="screenshots/screen3.jpg">
+          <img src="/ShopSeva_Screen_Shot/Screenshot_2025-12-24-12-59-53-61_7dacc03909fcac1f09a1726d1be664b0.jpg" />
+        </div>
+
+      </div>
+
+      <div class="slider-dots" id="sliderDots"></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- =========================
+     FULLSCREEN PREVIEW
+========================== -->
+<div class="preview-overlay hidden" id="previewOverlay">
+  <span class="close-preview">&times;</span>
+    <!-- Pager Indicator -->
+  <div class="preview-pager" id="previewPager">1 / 4</div>
+
+  <div class="preview-track" id="previewTrack"></div>
+  <div class="preview-content" id="previewContent"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
